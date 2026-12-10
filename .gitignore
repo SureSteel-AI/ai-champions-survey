@@ -1,0 +1,4 @@
+dist/
+preview/
+src/template-*.html
+__pycache__/

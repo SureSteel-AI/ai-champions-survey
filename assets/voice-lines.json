@@ -1,0 +1,10 @@
+{
+  "pick": "Which department are you in? Each one has its own list, so we can sort ideas by group.",
+  "about": "First, who's sharing these ideas? Your name stays with your ideas, so we can follow up with you.",
+  "list": "Thanks! So, what would you love to see automated? List every idea you have. A few words each is plenty.",
+  "sort": "Now let's sort them. How much time does each one eat up in a typical week? Drag each idea into a bucket.",
+  "moreinfo": "Nice work. If you've got a couple more minutes, we'd love a little more on each idea. Short on time? You can send your ideas as they are.",
+  "details": "Two quick questions for each idea. Answer what you can. Both are optional.",
+  "send": "Last thing. Would you want to help as an AI Champion? Pick one, then send your ideas.",
+  "done": "Sent! Thank you so much. We'll group similar ideas and follow up on the ones with the most impact."
+}
